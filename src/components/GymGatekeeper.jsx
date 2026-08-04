@@ -173,14 +173,24 @@ export default function GymGatekeeper({ selectedDate, children }) {
               </p>
             </div>
           </div>
-          <button 
-            className="btn-secondary" 
-            style={{ padding: '0.4rem 0.8rem', fontSize: '0.8rem', display: 'flex', alignItems: 'center', gap: '0.25rem' }}
-            onClick={() => removeGymAttendance(selectedDate)}
-          >
-            <RefreshCw size={12} />
-            <span>Reset Log</span>
-          </button>
+          <div style={{ display: 'flex', gap: '0.5rem' }}>
+            <button 
+              className="btn-secondary" 
+              style={{ padding: '0.4rem 0.8rem', fontSize: '0.8rem', display: 'flex', alignItems: 'center', gap: '0.25rem' }}
+              onClick={handleQuickUnlock}
+            >
+              <Dumbbell size={12} />
+              <span>Yes, I Trained!</span>
+            </button>
+            <button 
+              className="btn-secondary" 
+              style={{ padding: '0.4rem 0.8rem', fontSize: '0.8rem', display: 'flex', alignItems: 'center', gap: '0.25rem' }}
+              onClick={() => removeGymAttendance(selectedDate)}
+            >
+              <RefreshCw size={12} />
+              <span>Reset Log</span>
+            </button>
+          </div>
         </div>
 
         {/* Display macro tracker content */}
