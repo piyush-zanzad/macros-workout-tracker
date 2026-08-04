@@ -1,0 +1,126 @@
+/* Theme Variables Configuration */
+
+:root {
+  --font-sans: 'Outfit', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --transition-speed: 0.3s;
+}
+
+/* 1. DARK NEON THEME */
+[data-theme="dark-neon"] {
+  --bg-app: #030303;
+  --bg-card: rgba(18, 18, 24, 0.7);
+  --bg-card-hover: rgba(26, 26, 36, 0.85);
+  --border-color: rgba(0, 242, 254, 0.15);
+  --border-color-hover: rgba(0, 242, 254, 0.35);
+  --accent-color: #00f2fe;
+  --accent-glow: 0 0 15px rgba(0, 242, 254, 0.5);
+  --accent-secondary: #ff007f;
+  --accent-secondary-glow: 0 0 15px rgba(255, 0, 127, 0.5);
+  --accent-gradient: linear-gradient(135deg, #00f2fe 0%, #4facfe 100%);
+  --accent-gradient-secondary: linear-gradient(135deg, #ff007f 0%, #7928ca 100%);
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-accent: #020617;
+  --success-color: #10b981;
+  --success-glow: 0 0 12px rgba(16, 185, 129, 0.4);
+  --error-color: #ef4444;
+  --error-glow: 0 0 12px rgba(239, 68, 68, 0.4);
+  --input-bg: rgba(15, 15, 20, 0.6);
+  --grid-line: rgba(0, 242, 254, 0.03);
+  --glow-intensity: 1;
+  --track-bg: rgba(255, 255, 255, 0.08);
+  --text-other-month: rgba(255, 255, 255, 0.25);
+  --bg-list-item: rgba(255, 255, 255, 0.02);
+  --bg-list-item-hover: rgba(255, 255, 255, 0.05);
+  --border-list-item: rgba(255, 255, 255, 0.05);
+}
+
+/* 2. CYBERPUNK THEME */
+[data-theme="cyberpunk"] {
+  --bg-app: #0c0b0e;
+  --bg-card: rgba(18, 17, 22, 0.8);
+  --bg-card-hover: rgba(28, 26, 33, 0.95);
+  --border-color: rgba(254, 215, 17, 0.3);
+  --border-color-hover: rgba(254, 215, 17, 0.6);
+  --accent-color: #fed711;
+  --accent-glow: 0 0 12px rgba(254, 215, 17, 0.5);
+  --accent-secondary: #bc00dd;
+  --accent-secondary-glow: 0 0 15px rgba(188, 0, 221, 0.5);
+  --accent-gradient: linear-gradient(135deg, #fed711 0%, #f39c12 100%);
+  --accent-gradient-secondary: linear-gradient(135deg, #bc00dd 0%, #ff007f 100%);
+  --text-primary: #fcfcfc;
+  --text-secondary: #a0a0ba;
+  --text-accent: #000000;
+  --success-color: #00ff66;
+  --success-glow: 0 0 12px rgba(0, 255, 102, 0.4);
+  --error-color: #ff3333;
+  --error-glow: 0 0 12px rgba(255, 51, 51, 0.4);
+  --input-bg: rgba(25, 24, 30, 0.8);
+  --grid-line: rgba(254, 215, 17, 0.04);
+  --glow-intensity: 1.2;
+  --track-bg: rgba(255, 255, 255, 0.08);
+  --text-other-month: rgba(255, 255, 255, 0.25);
+  --bg-list-item: rgba(255, 255, 255, 0.02);
+  --bg-list-item-hover: rgba(255, 255, 255, 0.05);
+  --border-list-item: rgba(255, 255, 255, 0.05);
+}
+
+/* 3. SUNSET GYM THEME */
+[data-theme="sunset-gym"] {
+  --bg-app: #120c1f;
+  --bg-card: rgba(30, 20, 46, 0.7);
+  --bg-card-hover: rgba(42, 28, 64, 0.85);
+  --border-color: rgba(249, 115, 22, 0.2);
+  --border-color-hover: rgba(249, 115, 22, 0.45);
+  --accent-color: #f97316; /* Warm Orange */
+  --accent-glow: 0 0 15px rgba(249, 115, 22, 0.5);
+  --accent-secondary: #ec4899; /* Pink */
+  --accent-secondary-glow: 0 0 15px rgba(236, 72, 153, 0.5);
+  --accent-gradient: linear-gradient(135deg, #f97316 0%, #f43f5e 100%);
+  --accent-gradient-secondary: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%);
+  --text-primary: #fdf2f8;
+  --text-secondary: #cbd5e1;
+  --text-accent: #ffffff;
+  --success-color: #34d399;
+  --success-glow: 0 0 12px rgba(52, 211, 153, 0.4);
+  --error-color: #f87171;
+  --error-glow: 0 0 12px rgba(248, 113, 113, 0.4);
+  --input-bg: rgba(20, 13, 31, 0.7);
+  --grid-line: rgba(249, 115, 22, 0.04);
+  --glow-intensity: 0.8;
+  --track-bg: rgba(255, 255, 255, 0.08);
+  --text-other-month: rgba(255, 255, 255, 0.25);
+  --bg-list-item: rgba(255, 255, 255, 0.02);
+  --bg-list-item-hover: rgba(255, 255, 255, 0.05);
+  --border-list-item: rgba(255, 255, 255, 0.05);
+}
+
+/* 4. CLEAN LIGHT THEME */
+[data-theme="clean-light"] {
+  --bg-app: #f4f6f8;
+  --bg-card: rgba(255, 255, 255, 0.8);
+  --bg-card-hover: rgba(255, 255, 255, 0.95);
+  --border-color: rgba(99, 102, 241, 0.15);
+  --border-color-hover: rgba(99, 102, 241, 0.35);
+  --accent-color: #6366f1; /* Indigo */
+  --accent-glow: 0 4px 12px rgba(99, 102, 241, 0.2);
+  --accent-secondary: #06b6d4; /* Cyan */
+  --accent-secondary-glow: 0 4px 12px rgba(6, 182, 212, 0.2);
+  --accent-gradient: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  --accent-gradient-secondary: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-accent: #ffffff;
+  --success-color: #059669;
+  --success-glow: 0 4px 10px rgba(5, 150, 105, 0.2);
+  --error-color: #dc2626;
+  --error-glow: 0 4px 10px rgba(220, 38, 38, 0.2);
+  --input-bg: rgba(241, 245, 249, 0.9);
+  --grid-line: rgba(99, 102, 241, 0.02);
+  --glow-intensity: 0;
+  --track-bg: rgba(0, 0, 0, 0.08);
+  --text-other-month: rgba(0, 0, 0, 0.25);
+  --bg-list-item: rgba(0, 0, 0, 0.02);
+  --bg-list-item-hover: rgba(0, 0, 0, 0.04);
+  --border-list-item: rgba(0, 0, 0, 0.05);
+}
