@@ -9,6 +9,7 @@ import WorkoutLogger from './components/WorkoutLogger';
 import Analytics from './components/Analytics';
 import { LogOut, Dumbbell, Activity, CalendarDays } from 'lucide-react';
 import gsap from 'gsap';
+import { Analytics as VercelAnalytics } from '@vercel/analytics/react';
 
 // Style imports
 import './styles/theme.css';
@@ -129,6 +130,7 @@ export default function AppWrapper() {
   return (
     <AppProvider>
       <App />
+      <VercelAnalytics />
     </AppProvider>
   );
 }
